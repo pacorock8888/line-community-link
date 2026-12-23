@@ -45,6 +45,14 @@ h1 span { display: inline-block; }
 .num { flex: 0 0 22px; border-radius: 50%; text-align: center; line-height: 22px; font-size: 13px; font-weight: 700; color: #6b4800; background: #ffe6a5; }
 .fallback #status { color: #203d32; font-weight: 700; text-align: left; line-height: 1.55; }
 .fallback #status:empty { min-height: 0; margin: 0; }
+.steps .fig { display: block; }
+.pic { padding: 12px; background: #fff; border: 1px solid #ebd493; border-radius: 10px; text-align: center; }
+.pic svg { display: block; margin: 0 auto; max-width: 100%; }
+.pic small { display: block; margin-top: 6px; font-size: 13px; font-weight: 400; color: #526558; }
+.browsers { display: flex; justify-content: center; align-items: center; gap: 22px; font-weight: 700; }
+.browsers small { margin-top: 0; }
+.browsers svg { margin-bottom: 4px; }
+.browsers em { font-style: normal; color: #526558; }
 @media (max-width: 480px) { .fallback { padding: 14px; } }
 </style>
 </head>
@@ -64,7 +72,19 @@ h1 span { display: inline-block; }
 <ol class="steps">
 <li><span class="num">1</span><span>點上方黃色按鈕，複製連結。</span></li>
 <li><span class="num">2</span><span>離開 Facebook，打開手機的 <b>Safari 或 Chrome</b>。</span></li>
+<li class="fig"><div class="pic browsers" role="img" aria-label="Safari 和 Chrome 的圖示"><span><svg viewBox="0 0 72 72" width="60" height="60" aria-hidden="true"><rect width="72" height="72" rx="16" fill="#fff" stroke="#d5dcd6"/><circle cx="36" cy="36" r="28" fill="#1e8df0"/><g stroke="#fff" stroke-width="2" stroke-linecap="round"><line x1="59.0" y1="36.0" x2="62.0" y2="36.0"/><line x1="55.9" y1="47.5" x2="58.5" y2="49.0"/><line x1="47.5" y1="55.9" x2="49.0" y2="58.5"/><line x1="36.0" y1="59.0" x2="36.0" y2="62.0"/><line x1="24.5" y1="55.9" x2="23.0" y2="58.5"/><line x1="16.1" y1="47.5" x2="13.5" y2="49.0"/><line x1="13.0" y1="36.0" x2="10.0" y2="36.0"/><line x1="16.1" y1="24.5" x2="13.5" y2="23.0"/><line x1="24.5" y1="16.1" x2="23.0" y2="13.5"/><line x1="36.0" y1="13.0" x2="36.0" y2="10.0"/><line x1="47.5" y1="16.1" x2="49.0" y2="13.5"/><line x1="55.9" y1="24.5" x2="58.5" y2="23.0"/></g><path d="M53 19 40 40 32 32Z" fill="#f04438"/><path d="M19 53 40 40 32 32Z" fill="#fff"/></svg>Safari<small>藍色指南針</small></span><em>或</em><span><svg viewBox="0 0 72 72" width="60" height="60" aria-hidden="true"><rect width="72" height="72" rx="16" fill="#fff" stroke="#d5dcd6"/><path d="M36 36 L11.8 22.0 A28 28 0 0 1 60.2 22.0Z" fill="#ea4335"/><path d="M36 36 L60.2 22.0 A28 28 0 0 1 36.0 64.0Z" fill="#fbbc05"/><path d="M36 36 L36.0 64.0 A28 28 0 0 1 11.8 22.0Z" fill="#34a853"/><circle cx="36" cy="36" r="14" fill="#fff"/><circle cx="36" cy="36" r="10.5" fill="#4285f4"/></svg>Chrome<small>紅黃綠圓圈</small></span></div></li>
 <li><span class="num">3</span><span>長按<b>網址列</b>，點「貼上」，再按「前往」。</span></li>
+<li class="fig"><div class="pic"><svg viewBox="0 0 300 172" role="img" aria-label="長按網址列，點貼上，再按前往" font-family="-apple-system,BlinkMacSystemFont,'Noto Sans TC',sans-serif">
+<rect x="1" y="1" width="298" height="170" rx="16" fill="#fff" stroke="#c9d4cb" stroke-width="2"/>
+<rect x="16" y="68" width="268" height="40" rx="20" fill="#eef1ee" stroke="#087f46" stroke-width="2.5"/>
+<text x="34" y="94" font-size="16" fill="#6b786f">搜尋或輸入網址</text>
+<path d="M78 16h72a9 9 0 0 1 9 9v18a9 9 0 0 1-9 9h-28l-8 9-8-9H78a9 9 0 0 1-9-9V25a9 9 0 0 1 9-9Z" fill="#203d32"/>
+<text x="114" y="41" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">貼上</text>
+<circle cx="196" cy="88" r="17" fill="#ffc83d" opacity=".55"/><circle cx="196" cy="88" r="9" fill="#ffc83d"/>
+<path d="M190 90a6 6 0 0 1 12 0v16l14 4c5 1.500 8 5 7 10l-3 14h-26l-13-18c-3-5 3-9 7-6l2 2Z" fill="#ffe0bd" stroke="#8a5a2b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="232" y="124" width="52" height="34" rx="8" fill="#087f46"/><text x="258" y="147" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">前往</text>
+<text x="20" y="147" font-size="16" font-weight="700" fill="#c2410c">按住 → 貼上 → 前往</text>
+</svg><small>看到「貼上並前往」，直接按就好。</small></div></li>
 </ol>
 </section>
 </div>
